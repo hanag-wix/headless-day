@@ -16,11 +16,15 @@ A horror-themed tombstone shop built with [Astro](https://astro.build) on [Wix M
    ```
    npm install
    ```
-2. Run the local dev server (requires the [Wix CLI](https://dev.wix.com/docs/go-headless) and a connected Wix site — see `wix.config.json`):
+2. Connect the project to your own Wix site with the [Wix CLI](https://dev.wix.com/docs/go-headless) (this generates a local `wix.config.json` — intentionally not included/committed here, since it's specific to a single site):
+   ```
+   wix init
+   ```
+3. Run the local dev server:
    ```
    npm run dev
    ```
-3. Build and release:
+4. Build and release:
    ```
    npm run build
    npm run release
