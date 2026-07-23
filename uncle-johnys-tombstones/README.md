@@ -50,13 +50,14 @@ uncle-johnys-tombstones/
 
 ### Option A: Download & Run This Project
 
-1. **Sparse-clone just this folder** from the monorepo:
+1. **Sparse-clone just this folder** from the monorepo and navigate into it:
    ```bash
    git clone --filter=blob:none --sparse https://github.com/wix-incubator/headless-day.git
    cd headless-day
    git sparse-checkout set uncle-johnys-tombstones
    cd uncle-johnys-tombstones
    ```
+   > All commands below must be run from inside the `uncle-johnys-tombstones` folder.
 
 2. **Install dependencies:**
    ```bash
@@ -68,6 +69,8 @@ uncle-johnys-tombstones/
    ```bash
    wix init
    ```
+   > Make sure you run this from inside the `uncle-johnys-tombstones` folder, not the monorepo root — `wix init` looks for a project directory and will fail if run from the wrong place.
+
    When prompted, select an existing Wix site or create a new one. Make sure **Wix Stores** is installed on the site (you can add it from the Wix App Market).
 
 4. **Run locally:**
